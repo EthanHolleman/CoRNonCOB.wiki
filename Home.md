@@ -5,3 +5,7 @@ You can navigate to other pages using the sidebar.
 
 ## Benchmarks 
 
+ Week | Ethan | Ayesha |
+| :---:       |     :---:      |          :---: |
+| 1   | git status     | git status    |
+| 2     | git diff       | git diff      |
